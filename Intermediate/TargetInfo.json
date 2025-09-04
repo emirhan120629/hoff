@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "hoff",
+			"Path": "..\\Source\\hoff.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "hoffEditor",
+			"Path": "..\\Source\\hoffEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

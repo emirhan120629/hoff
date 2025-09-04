@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\hoff.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\hoff.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\hoffEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\hoff">
+      <UniqueIdentifier>{851F29BB-1070-3EFB-9FF5-B3BB4BA04CA6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\hoff\hanry.cpp">
+      <Filter>Source\hoff</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\hoff\hanry.h">
+      <Filter>Source\hoff</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\hoff\hoff.Build.cs">
+      <Filter>Source\hoff</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\hoff\hoff.cpp">
+      <Filter>Source\hoff</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\hoff\hoff.h">
+      <Filter>Source\hoff</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
